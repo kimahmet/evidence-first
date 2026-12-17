@@ -2,6 +2,10 @@
 name: evidence-first
 description: Review completion claims against observable outcomes, recover long projects from evidence, and separate technical checks from creative choices.
 ---
+Check available skill descriptions first. Use a matching skill and load only the references needed. Prefer a connected tool, then a working CLI. Use the browser for UI checks or when direct access falls short. For a single GitHub edit, read the current file, apply the change and compare the published revision.
+
+Save time and tokens by filtering long outputs, reusing valid evidence and rerunning checks affected by changes. Skip extra planning and workers for small tasks. Delegate distinct work or required independent review. Change approach after an unchanged failure. Preserve privacy, approval gates and verification of the actual outcome.
+
 
 Start from the original request and existing artifacts. Preserve confirmed decisions. Keep a private project record outside the published package. For small tasks, use just one concrete check.
 
